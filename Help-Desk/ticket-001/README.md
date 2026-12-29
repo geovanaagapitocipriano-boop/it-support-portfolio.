@@ -64,8 +64,11 @@ The function worked successfully, confirming that the issue had been resolved.
 
 ## 7. Evidence
 
-Screenshots can be added to document the investigation and troubleshooting process.
+### 1. Error Message
+![Error Message](evidence/error-message.png)
 
-- Error message
-- Default application configuration
-- Successful final test
+### 2. Default Application Settings 
+![Default App Settings](evidence/default-app-settings.png)
+
+### 3. Final Test
+![Sucessful Test](evidence/final-test.png)
