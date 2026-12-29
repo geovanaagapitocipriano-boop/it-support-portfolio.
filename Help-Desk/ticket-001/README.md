@@ -65,6 +65,6 @@ The function worked successfully, confirming that the issue had been resolved.
 ## 7. Evidence
 
 ### 1. Error Message
-![Error Message](evidence/error-message.png)
+![Error Message](evidence/error-message.jpg)
 
 
