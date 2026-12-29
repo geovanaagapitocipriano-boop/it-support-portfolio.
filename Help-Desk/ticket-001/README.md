@@ -67,8 +67,4 @@ The function worked successfully, confirming that the issue had been resolved.
 ### 1. Error Message
 ![Error Message](evidence/error-message.png)
 
-### 2. Default Application Settings 
-![Default App Settings](evidence/default-app-settings.png)
 
-### 3. Final Test
-![Sucessful Test](evidence/final-test.png)
